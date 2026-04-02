@@ -31,6 +31,7 @@ import { useState } from "react";
 
             <p style={{fontSize: "2vw"}}>Ingresa tu patente para ver el estado</p>
 
+
             <div>
                 <input
                     value={patente}
